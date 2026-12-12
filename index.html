@@ -14,23 +14,23 @@
     <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
     <style>
         :root {
-            --bg: #F7F4EF;
+            --bg: #F5F7FB;
             --bg-card: #FFFFFF;
-            --ink: #1A1A18;
-            --ink-soft: #4A4742;
-            --ink-mute: #6B6760;
-            --claude: #D97757;
-            --claude-deep: #C2410C;
-            --claude-soft: #F5E6DE;
-            --claude-tint: #FBF1EC;
-            --line: #E9E2D8;
+            --ink: #0F1E36;
+            --ink-soft: #3D4A63;
+            --ink-mute: #5B6780;
+            --claude: #C2410C;
+            --claude-deep: #9A3412;
+            --claude-soft: #FFEDD5;
+            --claude-tint: #FFF7ED;
+            --line: #E2E8F0;
             --meta: #1877F2;
-            --green: #16A34A;
+            --green: #15803D;
             --gold: #E0A82E;
             --radius: 18px;
             --radius-sm: 12px;
-            --shadow: 0 10px 30px rgba(40, 30, 20, .08);
-            --shadow-soft: 0 4px 16px rgba(40, 30, 20, .06);
+            --shadow: 0 10px 30px rgba(15, 30, 54, .08);
+            --shadow-soft: 0 4px 16px rgba(15, 30, 54, .06);
             --maxw: 1080px;
             --font: 'Urbanist', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
         }
@@ -58,7 +58,7 @@
 
         /* ===== HERO ===== */
         .hero { padding-top: 26px; padding-bottom: 30px; text-align: center }
-        .eyebrow { display: inline-flex; align-items: center; gap: 8px; background: var(--claude-soft); color: var(--claude-deep); border: 1px solid #EED8CC; font-weight: 700; font-size: 13px; letter-spacing: .3px; padding: 8px 16px; border-radius: 999px; margin-bottom: 22px; }
+        .eyebrow { display: inline-flex; align-items: center; gap: 8px; background: var(--claude-soft); color: var(--claude-deep); border: 1px solid #FED7AA; font-weight: 700; font-size: 13px; letter-spacing: .3px; padding: 8px 16px; border-radius: 999px; margin-bottom: 22px; }
         .hero h1 { font-size: clamp(28px, 5vw, 48px); line-height: 1.14; font-weight: 800; letter-spacing: -.5px; max-width: 940px; margin: 0 auto 16px; }
         .hero h1 .hl-blue { background-color: var(--claude); color: #fff; padding: 2px 6px; border-radius: 6px; display: inline-block; margin-bottom: 6px }
         .hero .sub { font-size: clamp(15px, 2.2vw, 18px); color: var(--ink-soft); max-width: 680px; margin: 0 auto 8px; font-weight: 500; }
@@ -114,11 +114,11 @@
         .cta-big {
             display: flex; flex-direction: column; align-items: center; justify-content: center;
             background: var(--claude); color: #fff; font-weight: 700; font-size: 18px; padding: 18px 24px;
-            border-radius: 12px; border: none; cursor: pointer; box-shadow: 0 10px 24px rgba(217, 119, 87, .25);
+            border-radius: 12px; border: none; cursor: pointer; box-shadow: 0 10px 24px rgba(194, 65, 12, .25);
             transition: transform .2s, box-shadow .2s; width: 100%; text-align: center; position: relative;
             overflow: hidden; isolation: isolate; animation: cta-pulse 5s ease-in-out infinite;
         }
-        .cta-big:hover { transform: translateY(-2px); box-shadow: 0 12px 28px rgba(217, 119, 87, .35) }
+        .cta-big:hover { transform: translateY(-2px); box-shadow: 0 12px 28px rgba(194, 65, 12, .35) }
         .cta-big::after {
             content: ""; position: absolute; top: 0; left: -150%; width: 50%; height: 100%; pointer-events: none;
             background: linear-gradient(120deg, rgba(255,255,255,0) 0%, rgba(255,255,255,.45) 45%, rgba(255,255,255,0) 100%);
@@ -132,9 +132,9 @@
         .cta-block .big { font-size: clamp(17px, 2.4vw, 21px); font-weight: 800; margin-bottom: 6px }
         .cta-block .small { font-size: 14px; color: var(--ink-mute); margin-bottom: 18px }
 
-        .btn { display: inline-flex; align-items: center; justify-content: center; background: var(--claude); color: #fff; font-weight: 700; font-size: 17px; letter-spacing: .3px; padding: 16px 42px; border-radius: 12px; border: none; cursor: pointer; box-shadow: 0 10px 24px rgba(217, 119, 87, .25); transition: transform .2s, box-shadow .2s; position: relative; overflow: hidden; }
+        .btn { display: inline-flex; align-items: center; justify-content: center; background: var(--claude); color: #fff; font-weight: 700; font-size: 17px; letter-spacing: .3px; padding: 16px 42px; border-radius: 12px; border: none; cursor: pointer; box-shadow: 0 10px 24px rgba(194, 65, 12, .25); transition: transform .2s, box-shadow .2s; position: relative; overflow: hidden; }
         .btn::after { content: ""; position: absolute; top: 0; left: -150%; width: 50%; height: 100%; pointer-events: none; background: linear-gradient(120deg, rgba(255,255,255,0) 0%, rgba(255,255,255,.45) 45%, rgba(255,255,255,0) 100%); transform: skewX(-20deg); animation: btn-shine 3.6s ease-in-out infinite; animation-delay: 1s; }
-        .btn:hover { transform: translateY(-2px); box-shadow: 0 12px 28px rgba(217, 119, 87, .35) }
+        .btn:hover { transform: translateY(-2px); box-shadow: 0 12px 28px rgba(194, 65, 12, .35) }
         .btn.full { width: 100%; max-width: 420px }
 
         .shead { text-align: center; margin-bottom: 34px }
@@ -157,7 +157,7 @@
         /* ===== CORE / TOOLS ===== */
         .claude-core { background: var(--bg-card); border: 1px solid var(--line); border-radius: var(--radius); padding: 30px 26px; box-shadow: var(--shadow-soft); display: flex; gap: 24px; align-items: center; margin-bottom: 24px; }
         @media(max-width:680px) { .claude-core { flex-direction: column; text-align: center; padding: 26px 20px } }
-        .claude-core .logo { width: 96px; height: 96px; flex: 0 0 96px; border-radius: 20px; background: var(--claude-soft); display: flex; align-items: center; justify-content: center; border: 1px solid #EED8CC; font-size: 40px; }
+        .claude-core .logo { width: 96px; height: 96px; flex: 0 0 96px; border-radius: 20px; background: var(--claude-soft); display: flex; align-items: center; justify-content: center; border: 1px solid #FED7AA; font-size: 40px; }
         .claude-core h3 { font-size: 13px; font-weight: 800; color: var(--claude-deep); text-transform: uppercase; letter-spacing: .6px; margin-bottom: 4px }
         .claude-core h4 { font-size: 21px; font-weight: 800; margin-bottom: 8px }
         .claude-core p { font-size: 15px; color: var(--ink-soft); max-width: 680px }
@@ -174,7 +174,7 @@
         .feat-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px }
         @media(max-width:740px) { .feat-grid { grid-template-columns: 1fr } }
         .feat { background: var(--bg-card); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px; box-shadow: var(--shadow-soft); position: relative; }
-        .feat .ic { width: 52px; height: 52px; border-radius: 12px; background: var(--claude-soft); display: flex; align-items: center; justify-content: center; margin-bottom: 14px; border: 1px solid #EED8CC; font-size: 22px; font-weight: 800; color: var(--claude-deep); }
+        .feat .ic { width: 52px; height: 52px; border-radius: 12px; background: var(--claude-soft); display: flex; align-items: center; justify-content: center; margin-bottom: 14px; border: 1px solid #FED7AA; font-size: 22px; font-weight: 800; color: var(--claude-deep); }
         .feat h3 { font-size: 17.5px; font-weight: 800; margin-bottom: 8px; line-height: 1.25 }
         .feat p { font-size: 14.5px; color: var(--ink-soft); line-height: 1.6 }
         .feat .tag { display: inline-block; font-size: 11px; font-weight: 700; color: var(--claude-deep); background: var(--claude-soft); padding: 3px 10px; border-radius: 999px; margin-bottom: 12px }
@@ -190,8 +190,8 @@
         .cmp-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px }
         @media(max-width:680px) { .cmp-grid { grid-template-columns: 1fr } }
         .cmp { border-radius: var(--radius); padding: 26px 24px; border: 1px solid var(--line) }
-        .cmp.bad { background: #FBF7F4 }
-        .cmp.good { background: linear-gradient(160deg, var(--claude-tint), #fff); border-color: #EED8CC }
+        .cmp.bad { background: #F1F5F9 }
+        .cmp.good { background: linear-gradient(160deg, var(--claude-tint), #fff); border-color: #FED7AA }
         .cmp h3 { font-size: 19px; font-weight: 800; margin-bottom: 16px; display: flex; align-items: center; gap: 8px }
         .cmp ul { list-style: none }
         .cmp li { font-size: 14.5px; padding: 8px 0 8px 28px; position: relative; color: var(--ink-soft); border-bottom: 1px solid var(--line) }
@@ -225,7 +225,7 @@
         .award-block p { font-size: 14px; color: var(--ink-soft); line-height: 1.6 }
         .award-block .abadge { display: inline-block; font-size: 11px; font-weight: 800; color: var(--claude-deep); background: var(--claude-soft); padding: 3px 10px; border-radius: 999px; margin-bottom: 8px }
         .mentor .stats { display: flex; flex-wrap: wrap; gap: 10px; margin: 14px 0 18px }
-        .mentor .stat { background: var(--claude-soft); color: var(--claude-deep); font-size: 13px; font-weight: 700; padding: 6px 12px; border-radius: 999px; border: 1px solid #EED8CC }
+        .mentor .stat { background: var(--claude-soft); color: var(--claude-deep); font-size: 13px; font-weight: 700; padding: 6px 12px; border-radius: 999px; border: 1px solid #FED7AA }
         .mentor h2 { font-size: 26px; font-weight: 800; margin-bottom: 4px }
         .mentor .role { font-size: 15px; color: var(--ink-mute); font-weight: 600; margin-bottom: 6px }
         .mentor p { font-size: 14.5px; color: var(--ink-soft); margin-bottom: 12px; line-height: 1.65 }
@@ -240,7 +240,7 @@
         .faq-a p { font-size: 14.5px; color: var(--ink-soft); line-height: 1.65 }
 
         /* ===== STICKY BAR ===== */
-        .sticky { position: fixed; bottom: 0; left: 0; right: 0; z-index: 90; background: rgba(255,255,255,.96); backdrop-filter: blur(8px); border-top: 1px solid var(--line); box-shadow: 0 -6px 24px rgba(40,30,20,.1); padding: 12px 16px; display: none; align-items: center; justify-content: center; gap: 18px; flex-wrap: wrap; }
+        .sticky { position: fixed; bottom: 0; left: 0; right: 0; z-index: 90; background: rgba(255,255,255,.96); backdrop-filter: blur(8px); border-top: 1px solid var(--line); box-shadow: 0 -6px 24px rgba(15,30,54,.1); padding: 12px 16px; display: none; align-items: center; justify-content: center; gap: 18px; flex-wrap: wrap; }
         @media(max-width:768px) { .sticky { display: flex } }
         .sticky .price { font-size: 18px; font-weight: 800 }
         .sticky .price s { color: var(--ink-mute); font-weight: 600; margin-right: 8px; font-size: 15px }
@@ -248,7 +248,7 @@
         @media(max-width:640px) { .sticky { gap: 10px; padding: 10px 12px } .sticky .btn { padding: 11px 26px; font-size: 14px } .sticky .price { font-size: 16px } }
         .foot-space { height: 90px }
 
-        .final { background: linear-gradient(160deg, var(--claude-tint), #fff); border-radius: var(--radius); padding: 44px 26px; text-align: center; border: 1px solid #EED8CC }
+        .final { background: linear-gradient(160deg, var(--claude-tint), #fff); border-radius: var(--radius); padding: 44px 26px; text-align: center; border: 1px solid #FED7AA }
         .final h2 { font-size: clamp(24px, 3.6vw, 34px); font-weight: 800; margin-bottom: 10px }
         .final p { font-size: 15.5px; color: var(--ink-soft); margin-bottom: 22px }
 
@@ -261,7 +261,7 @@
         .mobile-sticky .ms-label { color: var(--ink-soft); font-weight: 600; font-size: 12px; text-transform: uppercase }
         .mobile-sticky .ms-price { font-weight: 900; font-size: 18px; color: var(--claude-deep) }
         .mobile-sticky .ms-price s { color: var(--ink-mute); font-weight: 600; font-size: 13px; margin-right: 6px }
-        .mobile-sticky .ms-cta { background: var(--claude); color: #fff; font-weight: 700; font-size: 15px; padding: 10px 16px; border-radius: 8px; box-shadow: 0 4px 12px rgba(217,119,87,.2); user-select: none; transition: background-color .2s; white-space: nowrap; cursor: pointer }
+        .mobile-sticky .ms-cta { background: var(--claude); color: #fff; font-weight: 700; font-size: 15px; padding: 10px 16px; border-radius: 8px; box-shadow: 0 4px 12px rgba(194,65,12,.2); user-select: none; transition: background-color .2s; white-space: nowrap; cursor: pointer }
         .mobile-sticky .ms-cta:hover { background: var(--claude-deep) }
         .mobile-sticky .ms-note { text-align: center; color: var(--ink-soft); font-size: 11px; margin-top: 6px; font-weight: 500 }
         @media(max-width:768px) { .mobile-sticky { display: block } body.has-mobile-sticky { padding-bottom: calc(90px + var(--safe-bottom)) } }
@@ -293,6 +293,17 @@
         .offer .alt { display: block; width: 100%; background: none; border: none; margin-top: 12px; font: inherit; font-size: 14px; font-weight: 700; text-decoration: underline; color: var(--ink-soft); cursor: pointer }
         .offer .safe { text-align: center; font-size: 12px; color: var(--ink-mute); margin-top: 10px }
         @media (prefers-reduced-motion: reduce) { .cta-big, .cta-big::after, .btn::after { animation: none } html { scroll-behavior: auto } }
+        /* ===== NAVY TRUST ACCENTS ===== */
+        :root { --navy: #14284B }
+        .topbar { background: var(--navy) }
+        .book-cover { background: linear-gradient(160deg, #0F1E36, #1E3A6E) }
+        .book-cover .bc-tag { color: #FDBA74 }
+        .stat-card { border-top: 4px solid var(--navy) }
+        .stat-card .num, .shead h2 { color: var(--navy) }
+        .final { background: linear-gradient(160deg, #0F1E36, #1E3A6E); border-color: var(--navy); color: #fff }
+        .final p { color: #D6DEEB }
+        footer { background: #0F1E36; color: #B8C4D9; margin-top: 20px }
+        .faq-q:focus-visible, a:focus-visible, button:focus-visible { outline: 3px solid #2563EB; outline-offset: 2px }
     </style>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-J9G3MS08T0"></script>
