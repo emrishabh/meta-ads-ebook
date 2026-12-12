@@ -8,31 +8,7 @@
     <meta name="description" content="Meta Ads Mastery eBook by Rishabh Shukla — Learn to run profitable Facebook & Instagram Ads and build a Shopify store with consistent sales.">
     <title>Meta Ads Mastery — Run Profitable Facebook & Instagram Ads | Rishabh Shukla</title>
 
-    <!-- Meta Pixel Code -->
-    <script>
-        ! function(f, b, e, v, n, t, s) {
-            if (f.fbq) return;
-            n = f.fbq = function() {
-                n.callMethod ?
-                    n.callMethod.apply(n, arguments) : n.queue.push(arguments)
-            };
-            if (!f._fbq) f._fbq = n;
-            n.push = n;
-            n.loaded = !0;
-            n.version = '2.0';
-            n.queue = [];
-            t = b.createElement(e);
-            t.async = !0;
-            t.src = v;
-            s = b.getElementsByTagName(e)[0];
-            s.parentNode.insertBefore(t, s)
-        }(window,
-            document, 'script', 'https://connect.facebook.net/en_US/fbevents.js');
-        fbq('init', 'PASTE_YOUR_PIXEL_ID_HERE');
-        fbq('track', 'PageView');
-    </script>
-    <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=PASTE_YOUR_PIXEL_ID_HERE&ev=PageView&noscript=1"/></noscript>
-    <!-- End Meta Pixel Code -->
+    <!-- Meta Pixel: removed until a real Pixel ID is available -->
 
     <link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@400;600;700;800;900&display=swap" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
@@ -288,6 +264,34 @@
         .mobile-sticky .ms-cta:hover { background: var(--claude-deep) }
         .mobile-sticky .ms-note { text-align: center; color: var(--ink-soft); font-size: 11px; margin-top: 6px; font-weight: 500 }
         @media(max-width:768px) { .mobile-sticky { display: block } body.has-mobile-sticky { padding-bottom: calc(90px + var(--safe-bottom)) } }
+        .price-card .once { font-size: 14px; color: var(--ink-mute); font-weight: 600 }
+        .trustrow { list-style: none; display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; font-size: 13px; font-weight: 600; color: var(--ink-soft) }
+        .trustrow li { background: var(--bg-card); border: 1px solid var(--line); border-radius: 999px; padding: 6px 12px }
+        .trustrow a, .faq-a a { text-decoration: underline }
+        .fineprint { text-align: center; font-size: 13.5px; color: var(--ink-mute); max-width: 640px; margin: 18px auto 0 }
+        .notfor { max-width: 720px; margin: 0 auto }
+        .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px }
+        @media(max-width:740px) { .steps { grid-template-columns: 1fr } }
+        .bonus p { font-size: 14px; color: var(--ink-soft) }
+        .peek-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px }
+        .peek-grid a { background: var(--bg-card); border: 1px solid var(--line); border-radius: var(--radius-sm); box-shadow: var(--shadow-soft); padding: 8px; text-align: center; font-size: 13.5px; font-weight: 700 }
+        .peek-grid img { width: 100%; border-radius: 6px }
+        .peek-grid span { display: block; padding: 8px 0 2px }
+        @media(max-width:640px) { .peek-grid { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 78%; overflow-x: auto; scroll-snap-type: x mandatory } .peek-grid a { scroll-snap-align: start } }
+
+        /* ===== "WHAT YOU'LL GET" POPUP ===== */
+        dialog.offer { width: min(440px, calc(100vw - 28px)); max-height: 88vh; max-height: 88dvh; margin: auto; border: none; border-radius: var(--radius); padding: 24px 22px; background: var(--bg-card); color: var(--ink); box-shadow: 0 24px 70px rgba(0,0,0,.3); overflow-y: auto }
+        dialog.offer::backdrop { background: rgba(26,26,24,.6) }
+        .offer h2 { font-size: 22px; font-weight: 800; line-height: 1.2; padding-right: 36px }
+        .offer .by { font-size: 13.5px; color: var(--ink-mute); margin: 4px 0 14px }
+        .offer ul { list-style: none; margin-bottom: 16px }
+        .offer li { position: relative; padding: 6px 0 6px 24px; font-size: 14.5px; border-bottom: 1px solid var(--line) }
+        .offer li::before { content: "✓"; position: absolute; left: 0; color: var(--green); font-weight: 800 }
+        .offer .x { position: absolute; top: 10px; right: 10px; width: 40px; height: 40px; border: none; border-radius: 50%; background: var(--claude-tint); font-size: 22px; line-height: 1; cursor: pointer; color: var(--ink) }
+        .offer .cta-big { animation: none }
+        .offer .alt { display: block; width: 100%; background: none; border: none; margin-top: 12px; font: inherit; font-size: 14px; font-weight: 700; text-decoration: underline; color: var(--ink-soft); cursor: pointer }
+        .offer .safe { text-align: center; font-size: 12px; color: var(--ink-mute); margin-top: 10px }
+        @media (prefers-reduced-motion: reduce) { .cta-big, .cta-big::after, .btn::after { animation: none } html { scroll-behavior: auto } }
     </style>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-J9G3MS08T0"></script>
@@ -302,19 +306,20 @@
 
     <!-- TOP STRIP -->
     <div class="topbar">
-        <span>📘 Instant PDF Download · Written From Real ₹24,560 Ad Spend</span>
-        <span><span class="stars">★★★★★</span> Real Campaigns, Real Numbers</span>
+        <span>📘 Instant PDF Download · Includes a ₹24,560 Ad Spend Case Study</span>
+        <span>🔒 Secure checkout via Razorpay</span>
     </div>
 
     <!-- HERO -->
     <section class="hero wrap">
 
-        <h1>LEARN TO RUN <span class="hl-blue">PROFITABLE META ADS</span>, TRACK YOUR RESULTS THE RIGHT WAY & BUILD A <span class="hl-blue">SHOPIFY STORE</span> THAT SELLS EVERY DAY</h1>
-        <p class="sub">The complete Facebook &amp; Instagram Ads eBook for Indian entrepreneurs — Business Manager setup, audience targeting, ad creatives, budgeting, scaling to ₹50,000/day, and selling on Shopify. Written from real campaigns, real rupees, real results.</p>
+        <h1>LEARN TO RUN <span class="hl-blue">PROFITABLE META ADS</span>, TRACK YOUR RESULTS THE RIGHT WAY & BUILD A <span class="hl-blue">SHOPIFY STORE</span> THAT SELLS</h1>
+        <p class="sub">The complete Facebook &amp; Instagram Ads eBook for Indian entrepreneurs — Business Manager setup, audience targeting, ad creatives, budgeting, scaling to ₹50,000/day, and selling on Shopify. 32 pages, written by a founder who runs these campaigns.</p>
         <p class="note">(No prior experience with ads or Shopify needed — written for complete beginners)</p>
         <p class="note">📰 MechServi (built by the author) has been featured in <a href="https://theindianalert.com/mechservi-building-indias-first-organized-auto-care-marketplace/" target="_blank" rel="noopener" style="color:var(--claude-deep);font-weight:700">The Indian Alert</a></p>
 
-       <!-- LEFT: Book cover mockup (swap for your real cover image later) -->
+        <div class="hero-grid">
+        <!-- LEFT: Book cover -->
 <div class="book-cover">
     <div class="bc-tag">2026 Edition</div>
     <div class="bc-title">Meta Ads Mastery</div>
@@ -326,8 +331,7 @@
             <div class="hero-right">
                 <div class="price-card">
                     <span class="now">₹199</span>
-                    <span class="was">₹999</span>
-                    <span class="off">80% OFF</span>
+                    <span class="once">one-time · all bonuses included</span>
                 </div>
 
                 <div class="dm-info-row">
@@ -337,7 +341,7 @@
                     </div>
                     <div class="dm-info-card">
                         <div class="dm-label">Pages</div>
-                        <div class="dm-value">Step-by-Step Guide</div>
+                        <div class="dm-value">32 · 11 Chapters</div>
                     </div>
                 </div>
 
@@ -345,7 +349,11 @@
                     Get Instant Access — ₹199 Only
                     <small>(One-Time Payment · Lifetime Access)</small>
                 </a>
-                <p class="note">Delivered instantly to your email after payment · Bonuses worth <strong>₹2,000+</strong> included</p>
+                <ul class="trustrow">
+                    <li>🔒 Pay by Razorpay</li>
+                    <li>📩 PDF emailed within 24 hours</li>
+                    <li><a href="#look-inside">👀 See sample pages first</a></li>
+                </ul>
             </div>
         </div>
     </section>
@@ -353,21 +361,17 @@
     <!-- REAL RESULTS -->
     <section class="section wrap">
         <div class="shead">
-            <h2>These Aren't Made-Up Numbers — <span class="hl">Real Campaign Results</span></h2>
-            <p>From a live 30-day Meta Ads campaign run using the exact system taught inside this eBook.</p>
+            <h2>One Campaign, <span class="hl">Shown Honestly</span></h2>
+            <p>MechServi (the author's own car and bike service business), Lucknow. A 30-day lead-generation campaign to WhatsApp messages.</p>
         </div>
         <div class="stat-grid">
             <div class="stat-card"><div class="num">2,350+</div><div class="lbl">Leads Generated</div></div>
-            <div class="stat-card"><div class="num">15.69x</div><div class="lbl">ROAS Achieved</div></div>
-            <div class="stat-card"><div class="num">7.32%</div><div class="lbl">Conversion Rate</div></div>
-            <div class="stat-card"><div class="num">₹3.85L</div><div class="lbl">Revenue Tracked</div></div>
+            <div class="stat-card"><div class="num">₹10.45</div><div class="lbl">Cost Per Lead</div></div>
+            <div class="stat-card"><div class="num">356</div><div class="lbl">Confirmed Bookings</div></div>
+            <div class="stat-card"><div class="num">₹3.85L</div><div class="lbl">Revenue (15.69x ROAS)</div></div>
         </div>
 
-        <div class="ratingline">
-            <div class="stars">★★★★★</div>
-            <div class="score">Built on 3+ years of real Meta Ads spend</div>
-            <div class="count">₹24,560 spent · 356 confirmed bookings · Full case study inside</div>
-        </div>
+        <p class="fineprint">Ad spend: ₹24,560. This was a local service business, not a Shopify store. One campaign is not a promise: your results depend on your product, budget, audience and execution.</p>
         <br>
         <a href="https://rzp.io/rzp/HKJIkbYA" class="cta-big" aria-label="Buy Now">
             Get Instant Access — ₹199 Only
@@ -387,7 +391,7 @@
             <div>
                 <h3>Written By A Founder, Not A Theory Teacher</h3>
                 <h4>Real Campaigns. Real Rupees. Real Results.</h4>
-                <p>This eBook is written by Rishabh Shukla, Founder of MechServi, based on campaigns he has personally run and managed — not recycled theory. You get the exact Business Manager setup, targeting, creative, budgeting and scaling process used to generate 2,350+ leads and 15.69x ROAS.</p>
+                <p>This eBook is written by Rishabh Shukla, Founder of MechServi, based on campaigns he has personally run and managed — not recycled theory. You get the Business Manager setup, targeting, creative, budgeting and scaling process, plus the campaign case study above.</p>
             </div>
         </div>
 
@@ -414,6 +418,19 @@
     </section>
     <br>
 
+    <!-- LOOK INSIDE -->
+    <section class="section wrap" id="look-inside">
+        <div class="shead">
+            <h2>Look Inside <span class="hl">Before You Pay</span></h2>
+            <p>Three real pages from the eBook. Tap any page to read it full size.</p>
+        </div>
+        <div class="peek-grid">
+            <a href="sample-contents.jpg" target="_blank" rel="noopener"><img src="sample-contents.jpg" alt="Sample page: table of contents" loading="lazy" width="700" height="906"><span>Table of contents</span></a>
+            <a href="sample-budgeting.jpg" target="_blank" rel="noopener"><img src="sample-budgeting.jpg" alt="Sample page: budgeting chapter with daily budget plan" loading="lazy" width="700" height="906"><span>Budgeting chapter</span></a>
+            <a href="sample-mistakes.jpg" target="_blank" rel="noopener"><img src="sample-mistakes.jpg" alt="Sample page: common mistakes and how to avoid them" loading="lazy" width="700" height="906"><span>Common mistakes</span></a>
+        </div>
+    </section>
+
     <!-- CHAPTERS -->
     <section class="section wrap">
         <div class="shead">
@@ -437,7 +454,7 @@
                 <div class="ic">3</div>
                 <span class="tag">Creative</span>
                 <h3>Ad Creatives, Copy &amp; 50 Ready Headlines</h3>
-                <p>20 ready-to-use ad copy templates, 50 proven headlines and AI prompts to create scroll-stopping visuals — even with zero design skill.</p>
+                <p>10 ready-to-use ad copy templates, 50 headlines, 20 hooks and AI prompts to create scroll-stopping visuals — even with zero design skill.</p>
             </div>
             <div class="feat">
                 <div class="ic">4</div>
@@ -501,6 +518,21 @@
     </section>
     <br>
 
+    <!-- NOT FOR YOU -->
+    <section class="section wrap">
+        <div class="shead">
+            <h2>Please <span class="hl">Don't Buy</span> This If…</h2>
+        </div>
+        <div class="cmp bad notfor">
+            <ul>
+                <li>You want guaranteed sales or a fixed ROAS. No honest ads guide can promise that.</li>
+                <li>You have no money to test ads. The book's examples start around ₹500 a day.</li>
+                <li>You want someone to run the ads for you. This is a do-it-yourself guide.</li>
+                <li>You want a video course. This is a 32-page PDF.</li>
+            </ul>
+        </div>
+    </section>
+
     <!-- COMPARISON -->
     <section class="section wrap">
         <div class="shead">
@@ -543,47 +575,47 @@
     <!-- BONUSES -->
     <section class="section wrap">
         <div class="shead">
-            <h2>Buy Today &amp; Unlock Bonuses Worth <span class="hl">₹2,000+</span> Free</h2>
-            <p>Every bonus is included instantly with your purchase.</p>
+            <h2>5 Bonuses <span class="hl">Included</span></h2>
+            <p>Here is exactly what each one is.</p>
         </div>
         <div class="bonus-grid">
             <div class="bonus">
                 <div class="bnum">Bonus 1</div>
                 <div class="bic">✅</div>
                 <h3>Meta Ads Quick-Start Checklist</h3>
-                <div class="price"><s>₹499</s><span class="free">FREE</span></div>
+                <p>2-page PDF: setup, Pixel, launch and weekly review checks.</p>
             </div>
             <div class="bonus">
                 <div class="bnum">Bonus 2</div>
                 <div class="bic">💬</div>
-                <h3>Private WhatsApp Community Access</h3>
-                <div class="price"><span class="free">FREE</span></div>
+                <h3>Private WhatsApp Community</h3>
+                <p>A WhatsApp group for readers of the book.</p>
             </div>
             <div class="bonus">
                 <div class="bnum">Bonus 3</div>
                 <div class="bic">🛍️</div>
-                <h3>Shopify Sales Page Copy Template</h3>
-                <div class="price"><s>₹299</s><span class="free">FREE</span></div>
+                <h3>Ad Copy Structure Guide</h3>
+                <p>2-page PDF: primary text, headline and description formats with examples.</p>
             </div>
             <div class="bonus">
                 <div class="bnum">Bonus 4</div>
                 <div class="bic">🎨</div>
-                <h3>Ready-Made Canva Ad Templates</h3>
-                <div class="price"><s>₹999</s><span class="free">FREE</span></div>
+                <h3>Canva Ad Templates</h3>
+                <p>A link to Canva's ad template gallery to start your creatives from.</p>
             </div>
             <div class="bonus">
                 <div class="bnum">Bonus 5</div>
                 <div class="bic">🤖</div>
-                <h3>20 AI Prompts for Ad Copy &amp; Creatives</h3>
-                <div class="price"><s>₹499</s><span class="free">FREE</span></div>
+                <h3>20 AI Prompts</h3>
+                <p>1-page PDF of prompts for ad copy, visuals and video scripts.</p>
             </div>
         </div>
     </section>
 
     <section class="section wrap" style="padding-top:15px">
         <div class="cta-block">
-            <div class="big">Reserve Your Copy At ₹199 Before The Price Goes Up</div>
-            <div class="small">Regular price ₹999 · Bonuses worth ₹2,000+ included today only</div>
+            <div class="big">Get The eBook And All 5 Bonuses</div>
+            <div class="small">₹199 one-time payment</div>
             <a href="https://rzp.io/rzp/HKJIkbYA" class="cta-big" aria-label="Buy Now">
                 Get Instant Access — ₹199 Only
                 <small>(One-Time Payment · Lifetime Access)</small>
@@ -637,6 +669,18 @@
     </section>
     <br>
 
+    <!-- AFTER PAYMENT -->
+    <section class="section wrap">
+        <div class="shead">
+            <h2>What Happens <span class="hl">After You Pay</span></h2>
+        </div>
+        <div class="steps">
+            <div class="bonus"><div class="bnum">Step 1</div><h3>Pay ₹199 on Razorpay</h3><p>Enter your email and phone. Check the email spelling: your eBook goes there.</p></div>
+            <div class="bonus"><div class="bnum">Step 2</div><h3>Get the PDF by email</h3><p>Within 24 hours of successful payment. Check spam too.</p></div>
+            <div class="bonus"><div class="bnum">Step 3</div><h3>Stuck? Write to us</h3><p>Email <a href="mailto:help.instabeam@gmail.com"><u>help.instabeam@gmail.com</u></a> and we will resolve it.</p></div>
+        </div>
+    </section>
+
     <!-- FAQ -->
     <section class="section wrap">
         <div class="shead">
@@ -645,7 +689,7 @@
         <div id="faq">
             <div class="faq-item">
                 <div class="faq-q">How do I get the eBook after payment?</div>
-                <div class="faq-a"><p>It's delivered instantly to your email as a downloadable PDF right after your payment is confirmed.</p></div>
+                <div class="faq-a"><p>The PDF is sent to the email address you enter at checkout, within 24 hours of successful payment. If it does not arrive, check spam, then email <a href="mailto:help.instabeam@gmail.com">help.instabeam@gmail.com</a>.</p></div>
             </div>
             <div class="faq-item">
                 <div class="faq-q">I've never run Meta Ads. Is this for me?</div>
@@ -664,6 +708,14 @@
                 <div class="faq-a"><p>No. Results shown are from real campaigns the author has run personally, but ad performance depends on your product, budget, audience and execution — like any marketing skill, results vary.</p></div>
             </div>
             <div class="faq-item">
+                <div class="faq-q">Can I get a refund?</div>
+                <div class="faq-a"><p>This is a digital product, so sales are final once the eBook has been delivered. If you have a technical problem receiving the file, email us and we will resolve it. Please read the sample pages above before buying.</p></div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-q">Is my payment safe?</div>
+                <div class="faq-a"><p>Payment happens on Razorpay's payment page. This website never asks for or sees your card or UPI details.</p></div>
+            </div>
+            <div class="faq-item">
                 <div class="faq-q">Is this a one-time payment?</div>
                 <div class="faq-a"><p>Yes — ₹199 is a one-time payment for lifetime access to the PDF and all bonuses.</p></div>
             </div>
@@ -674,7 +726,7 @@
     <section class="section wrap">
         <div class="final">
             <h2>Ready to Run Profitable Meta Ads &amp; Grow Your Shopify Sales?</h2>
-            <p>Get the complete step-by-step system for ₹199 — instant download, lifetime access</p>
+            <p>Get the complete step-by-step system for a one-time ₹199</p>
             <a href="https://rzp.io/rzp/HKJIkbYA" class="cta-big" aria-label="Buy Now">
                 Get Instant Access — ₹199 Only
                 <small>(One-Time Payment · Lifetime Access)</small>
@@ -683,23 +735,25 @@
     </section>
 
     <footer>
-        © Rishabh Shukla · MechServi. All rights reserved.<br> This site is not part of the Facebook website or Meta Platforms Inc. Additionally, this site is NOT endorsed by Meta in any way. Results shared are illustrative and not guaranteed.
+        © Rishabh Shukla · MechServi. All rights reserved.<br> Questions? <a href="mailto:help.instabeam@gmail.com"><u>help.instabeam@gmail.com</u></a><br> This site is not part of the Facebook website or Meta Platforms Inc. Additionally, this site is NOT endorsed by Meta in any way. Results shared are illustrative and not guaranteed.
     </footer>
 
     <div class="foot-space"></div>
 
     <!-- STICKY BAR (desktop hidden via CSS, mobile uses mobile-sticky below) -->
     <div class="sticky">
-        <span class="price"><s>₹999</s> ₹199</span>
+        <span class="price">₹199</span>
         <a href="https://rzp.io/rzp/HKJIkbYA" class="btn">Buy Now</a>
     </div>
 
     <script>
         /* FAQ accordion */
         document.querySelectorAll('.faq-item').forEach(function(item) {
-            item.querySelector('.faq-q').addEventListener('click', function() {
-                item.classList.toggle('open');
-            });
+            var q = item.querySelector('.faq-q');
+            q.setAttribute('role', 'button'); q.tabIndex = 0; q.setAttribute('aria-expanded', 'false');
+            function toggle() { q.setAttribute('aria-expanded', item.classList.toggle('open')); }
+            q.addEventListener('click', toggle);
+            q.addEventListener('keydown', function(e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggle(); } });
         });
     </script>
 
@@ -707,18 +761,65 @@
     <div class="mobile-sticky" id="mobileSticky">
         <div class="ms-wrap">
             <div class="ms-left">
-                <div class="ms-label">Price today</div>
-                <div class="ms-price"><s>₹999</s> ₹199</div>
+                <div class="ms-label">One-time price</div>
+                <div class="ms-price">₹199</div>
             </div>
             <a href="https://rzp.io/rzp/HKJIkbYA" class="ms-cta" aria-label="Buy Now">Buy Now</a>
         </div>
-        <div class="ms-note">Instant PDF Delivery · Bonuses Worth ₹2,000+</div>
+        <div class="ms-note">Secure Razorpay checkout · 5 bonuses included</div>
     </div>
 
     <script>
         (function() {
             var bar = document.getElementById('mobileSticky');
             if (bar) document.body.classList.add('has-mobile-sticky');
+        })();
+    </script>
+
+    <!-- WHAT YOU'LL GET POPUP -->
+    <dialog class="offer" id="offer" aria-labelledby="offerTitle">
+        <button type="button" class="x" data-close aria-label="Close">×</button>
+        <h2 id="offerTitle">What you'll get for ₹199</h2>
+        <p class="by">Meta Ads Mastery · by Rishabh Shukla, Founder of MechServi</p>
+        <ul>
+            <li>32-page PDF eBook, 11 chapters</li>
+            <li>30-day step-by-step action plan</li>
+            <li>50 headlines, 20 hooks, 10 copy templates</li>
+            <li>Shopify store and Pixel setup chapter</li>
+            <li>Lead campaign case study with real numbers</li>
+            <li>5 bonuses: checklist, AI prompts, copy guide, Canva link, WhatsApp group</li>
+        </ul>
+        <a href="https://rzp.io/rzp/HKJIkbYA" class="cta-big">Get It Now — ₹199</a>
+        <button type="button" class="alt" data-close data-peek>Show me sample pages first</button>
+        <p class="safe">Secure Razorpay checkout · PDF emailed within 24 hours</p>
+    </dialog>
+
+    <script>
+        /* Show once per visit: after half the page, after 25 seconds, or when the mouse leaves the top */
+        (function() {
+            var d = document.getElementById('offer');
+            if (!d || !d.showModal) return;
+            var KEY = 'offerSeen', done = false, timer;
+            try { done = sessionStorage.getItem(KEY) === '1'; } catch (e) {}
+            function stop() {
+                done = true; clearTimeout(timer);
+                window.removeEventListener('scroll', onScroll);
+                document.removeEventListener('mouseout', onLeave);
+                try { sessionStorage.setItem(KEY, '1'); } catch (e) {}
+            }
+            function show() { if (done || document.hidden) return; stop(); d.showModal(); }
+            function onScroll() { if (window.scrollY + window.innerHeight > document.body.scrollHeight * 0.5) show(); }
+            function onLeave(e) { if (!e.relatedTarget && e.clientY <= 0) show(); }
+            d.addEventListener('click', function(e) {
+                var peek = e.target.closest('[data-peek]');
+                if (e.target === d || e.target.closest('[data-close]')) d.close();
+                if (peek) document.getElementById('look-inside').scrollIntoView();
+            });
+            document.querySelectorAll('a[href*="rzp.io"]').forEach(function(a) { a.addEventListener('click', stop); });
+            if (done) return;
+            window.addEventListener('scroll', onScroll, { passive: true });
+            document.addEventListener('mouseout', onLeave);
+            timer = setTimeout(show, 25000);
         })();
     </script>
 
